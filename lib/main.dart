@@ -118,10 +118,16 @@ class _Hero extends StatelessWidget {
       ),
       child: Column(
         children: [
+          // The wordmark is red on transparent, so it sits on a white panel
+          // to stay visible against the red hero.
           Container(
+            padding: EdgeInsets.symmetric(
+              horizontal: isWide ? 32 : 24,
+              vertical: isWide ? 22 : 16,
+            ),
             decoration: BoxDecoration(
-              borderRadius: BorderRadius.circular(36),
-              border: Border.all(color: Colors.white, width: 4),
+              color: Colors.white,
+              borderRadius: BorderRadius.circular(24),
               boxShadow: [
                 BoxShadow(
                   color: Colors.black.withValues(alpha: 0.25),
@@ -130,13 +136,10 @@ class _Hero extends StatelessWidget {
                 ),
               ],
             ),
-            child: ClipRRect(
-              borderRadius: BorderRadius.circular(32),
-              child: Image.asset(
-                'assets/images/logo.png',
-                width: isWide ? 140 : 112,
-                height: isWide ? 140 : 112,
-              ),
+            child: Image.asset(
+              'assets/images/logo.png',
+              width: isWide ? 280 : 200,
+              fit: BoxFit.contain,
             ),
           ),
           const SizedBox(height: 24),

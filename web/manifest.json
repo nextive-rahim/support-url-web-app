@@ -1,11 +1,11 @@
 {
-    "name": "support_url",
-    "short_name": "support_url",
+    "name": "Protiva Support",
+    "short_name": "Protiva",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#EB2027",
+    "theme_color": "#EB2027",
+    "description": "Support page for the Protiva app.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
